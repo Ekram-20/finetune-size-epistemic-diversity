@@ -34,16 +34,9 @@ Claim extraction needs an OpenAI API key. **Never put the key in code or noteboo
 
 ## Requirements
 
-```
-pip install -r requirements.txt
-```
-
 A GPU with bfloat16 support (A100 or L4) is recommended for training and generation; the analysis cells do not need a GPU.
+Credits in Open AI to access GPT-4 to extract the claims
 
 ## Licenses and data
 
 Dolly-15k is released under CC BY-SA 3.0. IssueBench prompts are used as released by the authors. Model outputs contain no personal data.
-
-## Citation
-
-<add the paper citation here after acceptance (omit during anonymous review)>
