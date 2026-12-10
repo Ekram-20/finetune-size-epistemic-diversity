@@ -1,4 +1,4 @@
-# Fine-Tuning Data Size and Epistemic Diversity (Qwen3-8B-Base)
+# Fine-Tuning Data Size and Epistemic Diversity
 
 Code for the paper *The Relationship Between Fine-Tuning Data Size and Epistemic Diversity: A Case Study on Qwen3-8B-Base*.
 
